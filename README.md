@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Adarsh Kartik 👋
 
-<!--
-**AK-Aerospace/AK-AEROSPACE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aerospace Engineering Student at SRM University
 
-Here are some ideas to get you started:
+I am passionate about propulsion systems, aircraft design, CFD simulations, avionics systems, and aerospace research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Technical Skills
+- CATIA V5
+- ANSYS Fluent
+- XFLR5
+- CAD Modeling
+- CFD Analysis
+- Python
+- Aerospace Systems
+- Technical Documentation
+
+## 🚀 Projects
+### Micro Turbojet Engine
+Designed and contributed to fabrication and assembly of a micro-turbojet engine focusing on airflow paths and thermodynamic principles.
+
+### Aircraft Fuel Tank Design
+Developed aircraft fuel tank CAD models using CATIA and performed LS-DYNA simulations for lightweight and safety-focused design.
+
+### Model Rocketry Avionics System
+Worked on avionics calibration, sensor validation, and technical documentation for ISRO Model Rocketry Competition.
+
+### Aircraft Systems Development
+Built systems related to auto-throttle, ACARS prototype in Python, and thrust reverser concepts.
+
+## 📚 Currently Learning
+- Advanced propulsion systems
+- Aerothermodynamics
+- Aerospace structural analysis
+- Flight systems integration
+
+## 🌍 Connect With Me
+LinkedIn: www.linkedin.com/in/adarsh-kartik-a40408266
+Email: adarshkartik02@gmail.com
